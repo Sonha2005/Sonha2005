@@ -20,15 +20,15 @@
 
     <!-- Hiệu ứng chữ xuất hiện từ trái sang phải -->
     <clipPath id="reveal">
-      <rect x="75" y="60" width="0" height="100">
-        <animate
-          attributeName="width"
-          values="0;810;810;0"
-          keyTimes="0;0.6;0.9;1"
-          dur="9s"
-          repeatCount="indefinite"/>
-      </rect>
-    </clipPath>
+       <rect x="0" y="40" width="0" height="150">
+         <animate
+           attributeName="width"
+           values="0;960;960;0"
+           keyTimes="0;0.6;0.9;1"     
+           dur="9s"
+           repeatCount="indefinite"/>
+       </rect>
+     </clipPath>
   </defs>
 
   <!-- Nền -->
@@ -39,12 +39,12 @@
   rx="14"
   fill="#091318"/>
 
-<!-- Lớp nền xanh mint sáng và tối chậm -->
+<!-- Nền đen cố định -->
 <rect
   width="960"
   height="220"
   rx="14"
-  fill="#174B3F">
+  fill="#000000"/>
 
   <animate
     attributeName="opacity"
@@ -161,19 +161,19 @@
   </g>
 
   <!-- Dòng chữ duy nhất -->
-  <g clip-path="url(#reveal)">
-    <text
-      x="480"
-      y="126"
-      text-anchor="middle"
-      font-family="Consolas, 'Courier New', monospace"
-      font-size="43"
-      font-weight="bold"
-      letter-spacing="2"
-      fill="#98FFCC"
-      filter="url(#glow)">
-      MECHATRONIC ENGINEERING
-    </text>
-  </g>
+<g clip-path="url(#reveal)">
+  <text
+    x="480"
+    y="132"
+    text-anchor="middle"
+    font-family="Consolas, 'Courier New', monospace"
+    font-size="64.5"
+    font-weight="bold"
+    letter-spacing="0.5"
+    fill="#98FFCC"
+    filter="url(#glow)">
+    MECHATRONIC ENGINEERING
+  </text>
+</g>
 
 </svg>
