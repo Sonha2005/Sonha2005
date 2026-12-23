@@ -31,28 +31,12 @@
      </clipPath>
   </defs>
 
-  <!-- Nền -->
-  <!-- Nền tối cố định -->
-<rect
-  width="960"
-  height="220"
-  rx="14"
-  fill="#091318"/>
-
-<!-- Nền đen cố định -->
+  <!-- Nền đen cố định -->
 <rect
   width="960"
   height="220"
   rx="14"
   fill="#000000"/>
-
-  <animate
-    attributeName="opacity"
-    values="0.10;0.55;0.10"
-    dur="8s"
-    repeatCount="indefinite"/>
-
-</rect>
 
   <!-- Các ngôi sao: sáng lên và mờ đi với nhịp riêng -->
   <g fill="#B9FFE7">
